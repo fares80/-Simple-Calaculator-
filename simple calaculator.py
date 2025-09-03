@@ -1,0 +1,5 @@
+num1 = input("enter the frist num: ")
+num2 = input("enter the second num: ")
+num3 = input("enter the third num:")
+result = float(num1)+float(num2)+float(num3)
+print(result)
